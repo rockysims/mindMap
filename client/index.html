@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graph Visualization</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Save/Load Controls -->
+        <div id="controls">
+            <button id="save-btn" class="control-btn" title="Save Graph">💾 Save</button>
+            <button id="load-btn" class="control-btn" title="Load Graph">📁 Load</button>
+            <button id="autosave-btn" class="control-btn" title="Auto Save">🔄 Auto Save</button>
+            <button id="load-autosave-btn" class="control-btn" title="Load Auto Save">📂 Load Auto Save</button>
+        </div>
+        
+        <canvas id="graph-canvas"></canvas>
+        
+        <!-- Node Edit Modal -->
+        <div id="node-modal" class="modal">
+            <div class="modal-content">
+                <h3>Edit Node</h3>
+                <div class="form-group">
+                    <label for="node-title">Title:</label>
+                    <input type="text" id="node-title" placeholder="Enter node title">
+                </div>
+                <div class="form-group">
+                    <label for="node-color">Color:</label>
+                    <input type="color" id="node-color" value="#666666">
+                </div>
+                <div class="modal-buttons">
+                    <button id="node-delete" class="delete-btn">Delete</button>
+                    <button id="node-cancel" class="cancel-btn">Cancel</button>
+                    <button id="node-save" class="save-btn">Save</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Edge Edit Modal -->
+        <div id="edge-modal" class="modal">
+            <div class="modal-content">
+                <h3>Edit Edge</h3>
+                <div class="form-group">
+                    <label for="edge-color">Color:</label>
+                    <input type="color" id="edge-color" value="#cccccc">
+                </div>
+                <div class="modal-buttons">
+                    <button id="edge-delete" class="delete-btn">Delete</button>
+                    <button id="edge-cancel" class="cancel-btn">Cancel</button>
+                    <button id="edge-save" class="save-btn">Save</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Confirm Modal -->
+        <div id="confirm-modal" class="modal">
+            <div class="modal-content">
+                <h3>Confirm Deletion</h3>
+                <p id="confirm-message"></p>
+                <div class="modal-buttons">
+                    <button id="confirm-cancel" class="cancel-btn">Cancel</button>
+                    <button id="confirm-ok" class="save-btn">OK</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script type="module" src="/graph/index.js"></script>
+</body>
+</html>
